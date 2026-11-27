@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>명함스캐너 개인정보처리방침</title>
-<meta name="description" content="명함스캐너(Android 앱) 개인정보처리방침 / Privacy Policy">
+<title>찰칵명함 개인정보처리방침</title>
+<meta name="description" content="찰칵명함(Android 앱) 개인정보처리방침 / Privacy Policy">
 <style>
   :root { --bg: #ffffff; --fg: #1d1f23; --muted: #5b6270; --line: #e3e6eb; --accent: #2f5bd3; --box: #f5f7fa; }
   @media (prefers-color-scheme: dark) {
@@ -26,13 +26,13 @@
 </head>
 <body>
 <main>
-<h1>명함스캐너 개인정보처리방침</h1>
+<h1>찰칵명함 개인정보처리방침</h1>
 <p class="meta">시행일: 2026년 11월 27일 · 개발자: bizhada · 문의: <a href="mailto:hada.ai.dev@gmail.com">hada.ai.dev@gmail.com</a></p>
 
 <div class="summary">
   <p><strong>요약</strong></p>
   <ul>
-    <li>명함스캐너(Android 앱, 이하 "앱")는 명함 정보를 <strong>사용자의 휴대폰 안에만</strong> 저장합니다.</li>
+    <li>찰칵명함(Android 앱, 이하 "앱")는 명함 정보를 <strong>사용자의 휴대폰 안에만</strong> 저장합니다.</li>
     <li>앱에는 인터넷 권한이 없고 개발자 서버도 없습니다. 개발자는 사용자의 명함 정보를 받거나 볼 수 없습니다.</li>
     <li>광고, 분석 도구, 계정 가입이 없습니다.</li>
     <li>스캔과 글자 인식은 Google Play 서비스(ML Kit)로 휴대폰 안에서 처리됩니다. Google은 이 기능을 운영하기 위해 기기 정보 등을 진단 목적으로 받을 수 있습니다(아래 4번).</li>
@@ -60,7 +60,7 @@
 
 <h2>4. Google Play 서비스(ML Kit)</h2>
 <p>명함 촬영(문서 스캐너)과 글자 인식에는 Google Play 서비스의 ML Kit를 사용합니다. 사진과 인식된 글자는 휴대폰 안에서 처리되며 개발자에게 전송되지 않습니다.
-다만 Google은 이 기능을 운영하고 개선하기 위해 기기 정보(제조사, 모델, OS 버전 등)와 기능 사용 통계를 진단 목적으로 수집할 수 있으며, 글자 인식 모델을 내려받을 때 인터넷을 사용합니다.
+다만 Google(ML Kit)은 이 기능을 운영하고 개선하기 위해 기기 정보(제조사, 모델, OS 버전 등), 앱 정보(패키지 이름, 버전), 설치별 식별자, 성능 지표 등을 진단·사용 통계 목적으로 수집할 수 있습니다. 이 정보는 전송 중 암호화되며 제3자에게 제공되지 않습니다(Google 안내 기준). 또한 Google Play 서비스는 글자 인식 모델을 내려받을 때 인터넷을 사용합니다.
 이 처리는 Google의 정책을 따릅니다.</p>
 <ul>
   <li><a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit 데이터 공개 안내</a></li>
@@ -82,7 +82,7 @@
 <p>개발자는 사용자 정보를 제3자에게 제공하거나 처리를 위탁하지 않습니다. 4번의 Google Play 서비스 처리는 Google이 자체 정책에 따라 수행합니다.</p>
 
 <h2>8. 권한</h2>
-<p>앱은 별도의 Android 권한(카메라, 연락처, 위치, 저장소, 인터넷 등)을 요청하지 않습니다. 촬영은 Google Play 서비스의 스캐너 화면에서 이루어지고, 백업 폴더와 파일은 사용자가 Android 파일 선택 화면에서 직접 고른 곳에만 접근합니다.</p>
+<p>앱은 카메라, 연락처, 위치, 저장소, 인터넷 권한을 요청하지 않습니다. Google Play 서비스 구성요소에 포함된 네트워크 연결 상태 확인 권한만 있으며, 인터넷 권한이 없으므로 앱이 직접 데이터를 보낼 수는 없습니다. 촬영은 Google Play 서비스의 스캐너 화면에서 이루어지고, 백업 폴더와 파일은 사용자가 Android 파일 선택 화면에서 직접 고른 곳에만 접근합니다.</p>
 
 <h2>9. 명함 속 다른 사람의 정보</h2>
 <p>명함에는 명함 주인의 개인정보가 담겨 있습니다. 사용자는 받은 명함 정보를 관련 법령에 맞게 다루어 주세요. 명함 주인이 삭제를 요청하면 앱에서 해당 명함을 삭제하면 됩니다.</p>
@@ -108,10 +108,10 @@
 <ul>
   <li>Business card details and photos you scan or enter (name, company, department, title, phone, email, address, website, memo) are stored only in the app's private storage on your phone. Deleting a card deletes it and its photo; uninstalling the app deletes all app data.</li>
   <li>The app has no internet permission and no developer server. The developer does not collect, receive, sell or share any user data. There are no ads, analytics or accounts.</li>
-  <li>Scanning and text recognition use Google Play services (ML Kit) and run on the device. Google may collect device information (such as manufacturer, model and OS version) and usage statistics for diagnostics, and downloads the recognition model over the internet, under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> (see the <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>).</li>
+  <li>Scanning and text recognition use Google Play services (ML Kit) and run on the device. Google (ML Kit) may collect device information (such as manufacturer, model and OS version), app information, per-installation identifiers and performance metrics for diagnostics and usage analytics, encrypted in transit and not shared with third parties, and downloads the recognition model over the internet, under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> (see the <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>).</li>
   <li>Backups are unencrypted zip files saved only to a location you choose; automatic backup runs only if you turn it on. If Google backup is enabled on your phone, Android may back up app data to your Google account.</li>
   <li>When you tap call, message, email, map, website, add to contacts or share, the selected details are passed to the app you choose.</li>
-  <li>The app requests no Android permissions and is not directed at children under 14.</li>
+  <li>The app requests no camera, contacts, location, storage or internet permission (only a network-state permission included by a Google Play services component; without internet permission the app itself cannot send data). It is not directed at children under 14.</li>
   <li>Changes to this policy will be posted on this page with a new effective date.</li>
 </ul>
 </section>
